@@ -1,7 +1,7 @@
 Welcome to the netsuite-engineering-constitutions wiki!
 
-<p align="center">
-  <img src="assets/cover-image.png" alt="NetSuite Engineering Constitutions" width="500" hight="500">
+<p align="ce[nter">
+  <img src="https://github.com/joshOrigami/netsuite-engineering-constitutions/blob/main/assets/cover-image.png" alt="NetSuite Engineering Constitutions" width="400" hight="400">
 </p>
 
 # netsuite-engineering-constitutions
